@@ -1,0 +1,13 @@
+{
+  "method": "Same-classifier Best-of-8",
+  "agent_path": "/home/jiuzl/robomimic_suite/robomimic/ckpts/wb_foundation_3mode_ep96.pth",
+  "agent_sha256": "9093822a714d9fde43f2bc122ac1303f135f49cc356055e59324f91b85b270fd",
+  "classifier_path": "/home/jiuzl/robomimic_suite/robomimic/ckpts/mc_classifier_3way_best.pth",
+  "classifier_sha256": "3e1e402a5ec174dbc2dcb284552acab52910b97ccf2eeaed8883689f79bd204d",
+  "target_mode": "right",
+  "target_mode_id": 2,
+  "num_candidates": 8,
+  "expected_episode_actions": 90,
+  "classifier_val_acc": 0.8355029585798817,
+  "timestamp": "2026-08-08T12:49:06.561094"
+}
